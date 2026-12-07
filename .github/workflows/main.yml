@@ -9,5 +9,5 @@ jobs:
   runs-on: ubuntu-latest
 
   steps:
-    - name: Hello
-    run: echo "Hello Guys"
+   - name: Hello
+     run: echo "Hello Guys"
