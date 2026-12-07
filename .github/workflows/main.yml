@@ -1,0 +1,13 @@
+name: First WOrkflow
+
+on:
+ push:
+  branches: "main"
+
+jobs:
+ testing:
+  runs-on: ubuntu-latest
+
+  steps:
+    - name: Hello
+    run: echo "Hello Guys"
